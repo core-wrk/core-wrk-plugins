@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.corewrk/assessments",
+  "title": "Core Wrk Assessments",
+  "description": "Contact-free SMB AI readiness audit, workflow bottleneck diagnostic, and 90-day AI adoption roadmap.",
+  "version": "1.0.0",
+  "websiteUrl": "https://corewrk.com/assessments/ai-readiness",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.corewrk.com/mcp"
+    }
+  ]
+}

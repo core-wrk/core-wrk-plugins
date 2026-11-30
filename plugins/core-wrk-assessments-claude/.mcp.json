@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "core-wrk-assessments": {
+      "type": "http",
+      "url": "https://mcp.corewrk.com/mcp"
+    }
+  }
+}

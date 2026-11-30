@@ -1,0 +1,41 @@
+{
+  "name": "core-wrk-assessments",
+  "version": "1.0.0",
+  "description": "Run a practical SMB AI readiness audit and workflow bottleneck diagnostic in chat with zero login or email gate. Answer five short operational questions to get a 0-50 readiness score, top bottlenecks, and a 90-day AI adoption roadmap structured as Audit, Optimize, Automate.",
+  "author": {
+    "name": "Core Wrk",
+    "url": "https://corewrk.com"
+  },
+  "homepage": "https://corewrk.com/assessments/ai-readiness",
+  "repository": "https://github.com/core-wrk/core-wrk-plugins",
+  "license": "MIT",
+  "keywords": [
+    "smb-ai-readiness",
+    "ai-readiness-audit",
+    "workflow-bottleneck-diagnostic",
+    "ai-adoption-roadmap",
+    "small-business-operations",
+    "audit-optimize-automate"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json",
+  "extensions": {
+    "com.openai": {
+      "displayName": "Core Wrk Assessments",
+      "shortDescription": "Contact-free SMB AI readiness audit, workflow bottleneck diagnostic, and 90-day AI adoption roadmap.",
+      "longDescription": "Run a practical SMB AI readiness audit and workflow bottleneck diagnostic in chat with zero login or email gate. Answer five short operational questions to get a 0-50 readiness score, top bottlenecks, and a 90-day AI adoption roadmap structured as Audit, Optimize, Automate.",
+      "category": "Business & Productivity",
+      "icon": "assets/icon.png",
+      "websiteUrl": "https://corewrk.com",
+      "supportUrl": "https://corewrk.com/assessments/ai-readiness",
+      "privacyPolicyUrl": "https://corewrk.com/privacy",
+      "termsOfServiceUrl": "https://corewrk.com/terms",
+      "auth": "none",
+      "starterPrompts": [
+        "Run an SMB AI readiness audit for my 25-person company.",
+        "Where should my team start with AI to reduce manual admin work without breaking existing workflows?",
+        "Diagnose our workflow bottlenecks and build a 90-day AI adoption roadmap."
+      ]
+    }
+  }
+}
