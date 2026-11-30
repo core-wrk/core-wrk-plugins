@@ -8,6 +8,7 @@
   },
   "homepage": "https://corewrk.com/assessments/ai-readiness",
   "repository": "https://github.com/core-wrk/core-wrk-plugins",
+  "privacyPolicyUrl": "https://corewrk.com/privacy",
   "license": "MIT",
   "keywords": [
     "smb-ai-readiness",
