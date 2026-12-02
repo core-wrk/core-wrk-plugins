@@ -3,8 +3,17 @@
   "name": "com.corewrk/assessments",
   "title": "Core Wrk Assessments",
   "description": "Contact-free SMB AI readiness audit, workflow bottleneck diagnostic, and 90-day AI adoption roadmap.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://corewrk.com/assessments/ai-readiness",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/core-wrk/core-wrk-plugins/main/plugins/core-wrk-assessments-openai/assets/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "600x600"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",

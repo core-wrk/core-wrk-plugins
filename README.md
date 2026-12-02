@@ -6,7 +6,7 @@ Public plugin manifests, conversational skills, and MCP Registry metadata for **
 
 - `plugins/core-wrk-assessments-openai/`: Portable OpenAI plugin manifest (`plugin.json`), remote MCP config (`mcp.json`), icon asset, and SMB AI Readiness skill.
 - `plugins/core-wrk-assessments-claude/`: Anthropic plugin bundle (`.claude-plugin/plugin.json`, `.mcp.json`, skill, README, and MIT license).
-- `registry/server.json`: Official MCP Registry metadata for `com.corewrk/assessments` (`1.0.0`).
+- `registry/server.json`: Official MCP Registry metadata for `com.corewrk/assessments` (`1.0.1`).
 
 ## Remote MCP Service
 
